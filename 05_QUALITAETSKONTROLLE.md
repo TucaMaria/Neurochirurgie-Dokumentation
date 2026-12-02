@@ -94,3 +94,6 @@
 
 ## Neuroradiologische Eingriffe – Gefäßzugang (26.11.2026)
 - Arterieller Zugang und Seite korrekt? Tägliche Pulskontrolle der Zugangsarterie und tatsächliche Befunde im Verlauf ausdrücklich berücksichtigt? Fehlende Bestätigung separat erfragt, keine unbelegten täglichen Kontrollen oder Normalbefunde? Punktionsstelle und periphere Durchblutung nur bei belegtem Befund ergänzt?
+
+## OP-Bericht – vollständiger Standardablauf (02.12.2026)
+- Bei ausdrücklicher Nutzerangabe einer komplikationslosen Standard-OP alle bestätigten eingriffsspezifischen Standardphasen chronologisch und ausführlich dargestellt, einschließlich Zugang, Präparation, Abschlusskontrolle und Wundverschluss? Keine unnötigen Rückfragen zu bestätigten Standardphasen, keine unbestätigten individuellen Befunde oder technischen Varianten?
